@@ -13,3 +13,4 @@ Static policy pages for iOS apps.
 ## Charmkit
 - Privacy Policy: `charmkit-privacy-policy.html`
 - Terms of Service: `charmkit-terms-of-service.html`
+- Support: `charmkit-support.html`
