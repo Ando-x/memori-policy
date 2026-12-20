@@ -9,3 +9,7 @@ Static policy pages for iOS apps.
 ## Mekimeki
 - Privacy Policy: `mekimeki-privacy-policy.html`
 - Terms of Service: `mekimeki-terms-of-service.html`
+
+## Charmkit
+- Privacy Policy: `charmkit-privacy-policy.html`
+- Terms of Service: `charmkit-terms-of-service.html`
